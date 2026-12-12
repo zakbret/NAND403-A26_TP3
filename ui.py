@@ -106,3 +106,4 @@ class RandomAnimatorGenerator(QWidget):
         scale_max=self.get_spin_values(self.scale_spins, "max_"),
         axes=self.axes
         )
+# correction
